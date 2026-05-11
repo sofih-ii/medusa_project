@@ -10,4 +10,5 @@ urlpatterns = [
     path('google-login/', views.google_login_start, name='google_login_start'),
     path('logout/', views.logout_view, name='logout'),
     path('chat/', views.chat, name='chat'),
+    path('api/chat/', views.chat_api, name='chat_api'),
 ]
